@@ -9,19 +9,17 @@ $dependencies = @(
         Sha256 = 'FBFEE05C6674CB6B00FE425E945CA4818D41EB34069B60DCB4A36221A0390FCC'
     },
     @{
-        Name = 'CrazyAE-1.20.1-v1.0.jar'
-        Url = 'https://mediafilez.forgecdn.net/files/9156/669/CrazyAE-1.20.1-v1.0.jar'
-        Sha256 = '7933796D56C9C2A6C459E99C1603FB3EDB7F039CEBB53B34DFDD97A5CAAB4E10'
-    },
-    @{
-        Name = 'aco-2.0.0.jar'
-        Url = 'https://mediafilez.forgecdn.net/files/9077/511/aco2.0.0-rc.7-vm-refs.8-local_1.20.1.jar'
-        Sha256 = 'DCD10CB901E10C25BB412EC9CFDEE454925179C8005B16C42A92BFB1DD0F36E5'
+        Name = 'CrazyAE-1.20.1-1.1.jar'
+        Url = $null
+        Sha256 = '4560E2F92071DF49F6E60283038CA061AD89EAA7093F39FE23B9C4AAB9645E34'
     }
 )
 foreach ($dependency in $dependencies) {
     $path = Join-Path $libs $dependency.Name
     if (!(Test-Path -LiteralPath $path)) {
+        if ($null -eq $dependency.Url) {
+            throw "Place $($dependency.Name) in $libs by hand"
+        }
         Invoke-WebRequest -Uri $dependency.Url -OutFile $path
     }
     if ((Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash -ne $dependency.Sha256) {
