@@ -49,6 +49,6 @@ side="BOTH"
 [[dependencies.crazy_capacity_bridge]]
 modId="ae2_crafting_optimizer"
 mandatory=true
-versionRange="[2.0.0-rc.7,3)"
+versionRange="[3.0.0,4.0.0)"
 ordering="AFTER"
 side="BOTH"

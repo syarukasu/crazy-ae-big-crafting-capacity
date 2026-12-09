@@ -24,7 +24,7 @@ CrazyAEのクラフトストレージを、ACOのBigInteger APIで正確に扱�
 
 **必須アドオンは[ACO](https://www.curseforge.com/minecraft/mc-mods/ae2-crafting-optimizer)と[CrazyAE](https://www.curseforge.com/minecraft/mc-mods/crazyae)の2つです。** それぞれが要求するAE2などの前提MODも導入してください。InsaneAE・AQEは任意です。
 
-Forge 1.20.1 / Java 17。対象構成はCrazyAE 1.0、ACO 2.0 refs.8または互換版、AE2 15.4.10、Forge 47.4.18以降です。サーバーとクライアントに同じバージョンのJARを導入してください。
+Forge 1.20.1 / Java 17。対象構成はCrazyAE 1.0、ACO 3.0.0以降（API v5）、AE2 15.4.10、Forge 47.4.18以降です。サーバーとクライアントに同じバージョンのJARを導入してください。
 
 **Alpha版です。** 上位統合器・専用タブは0.2.1の機能です。既存Combinerの容量互換機能を提供する0.1.1には含まれません。
 
@@ -52,7 +52,7 @@ Existing Combiners are not replaced automatically. Move their crafting-storage i
 
 **Required addon mods: [ACO](https://www.curseforge.com/minecraft/mc-mods/ae2-crafting-optimizer) and [CrazyAE](https://www.curseforge.com/minecraft/mc-mods/crazyae).** Install their dependencies, including AE2, as well. InsaneAE and AQE are optional.
 
-Forge 1.20.1 / Java 17. Target versions: CrazyAE 1.0, ACO 2.0 refs.8 or a compatible build, AE2 15.4.10 and Forge 47.4.18+. Install the same addon version on the server and clients.
+Forge 1.20.1 / Java 17. Target versions: CrazyAE 1.0, ACO 3.0.0+ (API v5), AE2 15.4.10 and Forge 47.4.18+. Install the same addon version on the server and clients.
 
 **Alpha.** The upgraded block and dedicated tab are available in 0.2.1. Version 0.1.1 provides capacity compatibility for the original Combiner and does not include these additions.
 
